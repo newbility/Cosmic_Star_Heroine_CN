@@ -40,15 +40,15 @@
 
 ## 实机截图
 
-以下是当前隔离汉化 QA 的实际游戏截图（不是正式 Steam 启动截图）。
+以下为用户实际验收时提供的隔离汉化 QA 截图（不是正式 Steam 启动截图）。
 
-![01-title](screenshots/01-title.png)
+![标题界面](screenshots/01-title.webp)
 
-![02-load-game](screenshots/02-load-game.png)
+![特工名录](screenshots/02-directory.webp)
 
-![03-character-directory](screenshots/03-character-directory.png)
+![主菜单与角色栏](screenshots/03-menu-party.webp)
 
-![04-character-directory](screenshots/04-character-directory.png)
+![战斗界面](screenshots/04-battle.webp)
 
 ## 版权及免责声明
 
